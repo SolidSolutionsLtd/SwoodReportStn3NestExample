@@ -1,43 +1,99 @@
 const reportDataRaw ={
-  "guid": "63f4874b-b8be-43c4-b14c-3c0b59cc257c",
-  "reportGUID": "b6c63bae-2151-40f3-8248-ca8e91ffe9d5",
-  "reportVersion": "2025.2.0",
-  "schemaVersion": 1,
+  "guid": "4f982af6-09a1-4c2d-b5bf-a85d6dae39d8",
+  "reportGUID": "a3e1cb69-e3f9-4f47-a5c8-8a8328e36501",
+  "reportVersion": "2026.0.1",
+  "schemaVersion": 2,
   "projectName": "SwoodNesting",
-  "projectPath": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodNesting.SLDASM",
-  "reportPath": "C:\\Swood Reports\\2025_12\\SwoodNesting",
+  "projectPath": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodNesting.sldasm",
+  "reportPath": "C:\\Swood Reports\\2026_05\\SwoodNesting",
   "variables": [
     {
       "alias": "AutoDrawings",
       "value": "False"
     },
     {
-      "alias": "CUTTINGPATTERN_FULL_RESULT",
-      "value": ""
+      "alias": "CuttingPatternPlus",
+      "value": "False"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingBottom",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingLeft",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingRight",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingTop",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_sawHorizontal",
+      "value": "5"
+    },
+    {
+      "alias": "CuttingPatternPlus_sawVertical",
+      "value": "5"
+    },
+    {
+      "alias": "DAY",
+      "value": "18"
     },
     {
       "alias": "DXFPanels",
       "value": "False"
     },
     {
-      "alias": "isCompleted",
+      "alias": "DXFSheets",
       "value": "False"
     },
     {
+      "alias": "eDrawingsFrames",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsHardware",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsPanels",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsProject",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsSheets",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsSubFrames",
+      "value": "False"
+    },
+    {
+      "alias": "MODULE_PROGRAMOFFCUTS_ISACTIVE",
+      "value": "True"
+    },
+    {
       "alias": "MONTH",
-      "value": "12"
+      "value": "05"
     },
     {
       "alias": "NESTING_OFFCUTS_AREA_RATIO",
-      "value": "0.512955717745319"
+      "value": "0.513"
     },
     {
       "alias": "NESTING_SCRAPS_AREA_RATIO",
-      "value": "0.594291693680637"
+      "value": "0.594"
     },
     {
       "alias": "NESTING_WASTE_AREA_RATIO",
-      "value": "0.0813359759353183"
+      "value": "0.081"
     },
     {
       "alias": "PDFFrames",
@@ -73,7 +129,7 @@ const reportDataRaw ={
     },
     {
       "alias": "REPORT_VERSION",
-      "value": "2025.2.0"
+      "value": "2026.0.1"
     },
     {
       "alias": "REPORTCFGDIR",
@@ -93,19 +149,15 @@ const reportDataRaw ={
     },
     {
       "alias": "REPORTPATH",
-      "value": "C:\\Swood Reports\\2025_12\\SwoodNesting"
+      "value": "C:\\Swood Reports\\2026_05\\SwoodNesting"
     },
     {
       "alias": "ReportVersion",
-      "value": "3.0.0-beta.1"
+      "value": "3.0.0-beta.11"
     },
     {
       "alias": "SimpleReport",
       "value": "False"
-    },
-    {
-      "alias": "status",
-      "value": "pending"
     },
     {
       "alias": "SummaryAuthor",
@@ -117,7 +169,7 @@ const reportDataRaw ={
     },
     {
       "alias": "SummaryCreatedDate",
-      "value": "11/09/2024 22:30:58"
+      "value": "11/09/2024 23:30:58"
     },
     {
       "alias": "SummaryKeywords",
@@ -129,7 +181,7 @@ const reportDataRaw ={
     },
     {
       "alias": "SummarySavedDate",
-      "value": "09/12/2025 14:12:05"
+      "value": "18/05/2026 22:27:22"
     },
     {
       "alias": "SummarySubject",
@@ -144,15 +196,31 @@ const reportDataRaw ={
       "value": "C:\\Swood Data Directory\\"
     },
     {
+      "alias": "SwoodManager",
+      "value": "False"
+    },
+    {
+      "alias": "SwoodManagerHost",
+      "value": "localhost"
+    },
+    {
+      "alias": "SwoodManagerPort",
+      "value": "5000"
+    },
+    {
+      "alias": "SwoodManagerReportsDirectory",
+      "value": "C:\\Swood Reports"
+    },
+    {
       "alias": "YEAR",
-      "value": "2025"
+      "value": "2026"
     }
   ],
   "serialNumbers": {
     "name": "REPORT_SERIALNUMBERS",
     "variables": []
   },
-  "createdDate": "2025-12-09T14:29:13.9707514+00:00",
+  "createdDate": "2026-05-18T22:57:10.3165991+01:00",
   "createdBy": "AzureAD\\RomelCumare",
   "variableDefinitions": {
     "report": [
@@ -166,14 +234,88 @@ const reportDataRaw ={
         "type": "S"
       },
       {
+        "alias": "CuttingPatternPlus",
+        "type": "B",
+        "desc": "Enable CuttingPatternPlus"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingBottom",
+        "type": "D",
+        "desc": "Bottom padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingLeft",
+        "type": "D",
+        "desc": "Left padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingRight",
+        "type": "D",
+        "desc": "Right padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingTop",
+        "type": "D",
+        "desc": "Top padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_sawHorizontal",
+        "type": "D",
+        "desc": "Saw horizontal thickness "
+      },
+      {
+        "alias": "CuttingPatternPlus_sawVertical",
+        "type": "D",
+        "desc": "Saw vertical thickness "
+      },
+      {
+        "alias": "DAY",
+        "type": "S",
+        "desc": ""
+      },
+      {
         "alias": "DXFPanels",
         "type": "B",
         "desc": ""
       },
       {
-        "alias": "isCompleted",
+        "alias": "DXFSheets",
         "type": "B",
         "desc": ""
+      },
+      {
+        "alias": "eDrawingsFrames",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsHardware",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsPanels",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsProject",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsSheets",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsSubFrames",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "MODULE_PROGRAMOFFCUTS_ISACTIVE",
+        "type": "B"
       },
       {
         "alias": "MONTH",
@@ -263,11 +405,6 @@ const reportDataRaw ={
         "desc": ""
       },
       {
-        "alias": "status",
-        "type": "S",
-        "desc": ""
-      },
-      {
         "alias": "SummaryAuthor",
         "type": "S",
         "desc": ""
@@ -313,22 +450,32 @@ const reportDataRaw ={
         "desc": ""
       },
       {
+        "alias": "SwoodManager",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerHost",
+        "type": "S",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerPort",
+        "type": "I",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerReportsDirectory",
+        "type": "S",
+        "desc": ""
+      },
+      {
         "alias": "YEAR",
         "type": "S",
         "desc": ""
       }
     ],
     "panels": [
-      {
-        "alias": "isCompleted",
-        "type": "B",
-        "desc": ""
-      },
-      {
-        "alias": "isDamaged",
-        "type": "B",
-        "desc": ""
-      },
       {
         "alias": "PAN_ANGLEINPART",
         "type": "A"
@@ -752,6 +899,11 @@ const reportDataRaw ={
         "desc": ""
       },
       {
+        "alias": "MASS",
+        "type": "R",
+        "desc": ""
+      },
+      {
         "alias": "NAME",
         "type": "S"
       },
@@ -855,6 +1007,10 @@ const reportDataRaw ={
       {
         "alias": "BAND_WIDTH",
         "type": "R"
+      },
+      {
+        "alias": "EBMAT_ALPHA_IDX",
+        "type": "S"
       },
       {
         "alias": "EBMAT_C",
@@ -969,16 +1125,28 @@ const reportDataRaw ={
         "type": "S"
       },
       {
-        "alias": "DRAWING_LAYER",
-        "type": "S"
-      },
-      {
         "alias": "EXCLUDE",
         "type": "B"
       },
       {
         "alias": "EXCLUDEID",
         "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
       },
       {
         "alias": "MAT_COSTTYPE",
@@ -1043,14 +1211,6 @@ const reportDataRaw ={
       {
         "alias": "MAT_WITHGRAIN",
         "type": "B"
-      },
-      {
-        "alias": "MATERIAL_TYPE",
-        "type": "S"
-      },
-      {
-        "alias": "MYCUSTOMPROP",
-        "type": "S"
       },
       {
         "alias": "PAINT",
@@ -1144,19 +1304,19 @@ const reportDataRaw ={
       },
       {
         "alias": "PROG_NSHEETSURFACE",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETSURFACEUSEDBYPARTS",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETSURFACEUSEDBYSCRAPS",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETWASTEAREA",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_OFFCUTCOUNT",
@@ -1164,7 +1324,7 @@ const reportDataRaw ={
       },
       {
         "alias": "PROG_OFFCUTS_AREA",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_OP0ZXPANELZ",
@@ -1287,12 +1447,40 @@ const reportDataRaw ={
       {
         "alias": "PROGPART_NESTING_PARENT",
         "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTCOLOR",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTCONFIG",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTINDEX",
+        "type": "I"
+      },
+      {
+        "alias": "PROGPART_NPARENTNAME",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTPATH",
+        "type": "S"
       }
     ],
     "boards": [
       {
         "alias": "MYBOARDPROP",
         "type": "S"
+      },
+      {
+        "alias": "NBOARD_BOT_GRAIN_ANGLE",
+        "type": "A"
+      },
+      {
+        "alias": "NBOARD_CAN_FLIP_TOP_BOT",
+        "type": "B"
       },
       {
         "alias": "NBOARD_COST",
@@ -1339,12 +1527,20 @@ const reportDataRaw ={
         "type": "D"
       },
       {
+        "alias": "NBOARD_TOP_GRAIN_ANGLE",
+        "type": "A"
+      },
+      {
         "alias": "NBOARD_TYPE",
         "type": "I"
       },
       {
         "alias": "NBOARD_W",
         "type": "D"
+      },
+      {
+        "alias": "TESTING",
+        "type": "S"
       }
     ],
     "tools": [
@@ -1463,6 +1659,310 @@ const reportDataRaw ={
       {
         "alias": "TOOL_USED",
         "type": "B"
+      }
+    ],
+    "shapeVariables": [
+      {
+        "alias": "EBSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBSHAPE_N",
+        "type": "S"
+      }
+    ],
+    "endShapeVariables": [
+      {
+        "alias": "EBENDSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBENDSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBENDSHAPE_N",
+        "type": "S"
+      },
+      {
+        "alias": "EBENDSHAPE_ROUNDED",
+        "type": "B"
+      }
+    ],
+    "additionalShapeVariables": [
+      {
+        "alias": "EBADDSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBADDSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBADDSHAPE_N",
+        "type": "S"
+      }
+    ],
+    "bottomMaterialVariables": [
+      {
+        "alias": "BEAM_SAW",
+        "type": "B"
+      },
+      {
+        "alias": "BOARD_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "BOARD_WIDTH",
+        "type": "R"
+      },
+      {
+        "alias": "CATEGORY",
+        "type": "S"
+      },
+      {
+        "alias": "EXCLUDE",
+        "type": "B"
+      },
+      {
+        "alias": "EXCLUDEID",
+        "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_COSTTYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_CUTREF",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_DENSITY",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_DESC",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_ISFORSAW",
+        "type": "B"
+      },
+      {
+        "alias": "MAT_LAYERSCOUNT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_MACHININGCOSTFACTOR",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_NAME",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_STOCKS_AREA",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_STOCKS_COUNT",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_STOCKS_LENGTH",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_STOCKS_VOLUME",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_T",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_TYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_UCOST",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_WITHGRAIN",
+        "type": "B"
+      },
+      {
+        "alias": "PAINT",
+        "type": "B"
+      },
+      {
+        "alias": "WELDMENT",
+        "type": "B"
+      }
+    ],
+    "topMaterialVariables": [
+      {
+        "alias": "BEAM_SAW",
+        "type": "B"
+      },
+      {
+        "alias": "BOARD_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "BOARD_WIDTH",
+        "type": "R"
+      },
+      {
+        "alias": "CATEGORY",
+        "type": "S"
+      },
+      {
+        "alias": "EXCLUDE",
+        "type": "B"
+      },
+      {
+        "alias": "EXCLUDEID",
+        "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_COSTTYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_CUTREF",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_DENSITY",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_DESC",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_ISFORSAW",
+        "type": "B"
+      },
+      {
+        "alias": "MAT_LAYERSCOUNT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_MACHININGCOSTFACTOR",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_NAME",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_STOCKS_AREA",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_STOCKS_COUNT",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_STOCKS_LENGTH",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_STOCKS_VOLUME",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_T",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_TYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_UCOST",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_WITHGRAIN",
+        "type": "B"
+      },
+      {
+        "alias": "PAINT",
+        "type": "B"
+      },
+      {
+        "alias": "WELDMENT",
+        "type": "B"
+      }
+    ],
+    "multiBodyStockVariables": [
+      {
+        "alias": "MBST_BODYL",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_BODYT",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_BODYW",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_B",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_F",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_L",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_R",
+        "type": "D"
       }
     ],
     "spindles": [
@@ -1594,51 +2094,50 @@ const reportDataRaw ={
   },
   "panels": [
     {
-      "ID": "7742325a-a432-4dc7-818f-115253e35f85",
-      "name": "Back Support_Doors_SwoodDesign_1",
-      "programs": [],
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
+      "name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+      "programs": [
+        "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+      ],
       "stocks": [
-        "7742325a-a432-4dc7-818f-115253e35f85.CORE"
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.CORE"
       ],
       "processZones": [],
-      "edgebands": [],
+      "edgebands": [
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband1",
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband2",
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband3",
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband4"
+      ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
         },
         {
           "alias": "PAN_EBC_BL",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBC_RB",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
+          "value": "000:011:001:010"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
@@ -1654,19 +2153,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "1158"
+          "value": "946"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "1158"
+          "value": "946"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "1158"
+          "value": "944"
         },
         {
           "alias": "PAN_STL",
-          "value": "1158"
+          "value": "946"
         },
         {
           "alias": "PAN_STT",
@@ -1674,7 +2173,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STW",
-          "value": "100"
+          "value": "380.5"
         },
         {
           "alias": "PAN_T",
@@ -1690,15 +2189,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_W",
-          "value": "100"
+          "value": "380.5"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "100"
+          "value": "380.5"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "100"
+          "value": "378.5"
         }
       ],
       "serialNumbers": {
@@ -1722,7 +2221,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Back Support_Doors_SwoodDesign_1_panel-01.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -1731,24 +2230,16 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
-      "name": "BACK_Back_High Cabinet_SwoodDesign_1_1",
+      "ID": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
+      "name": "Back Support_Doors_SwoodDesign_1",
       "programs": [],
       "stocks": [
-        "2cd1eba1-dc76-4eaf-921b-5b053d120e2d.CORE"
+        "4441de20-c3a1-43d2-b2e6-2d0554b46bcd.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -1791,51 +2282,51 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "918"
+          "value": "1158"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "918"
+          "value": "1158"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "918"
+          "value": "1158"
         },
         {
           "alias": "PAN_STL",
-          "value": "918"
+          "value": "1158"
         },
         {
           "alias": "PAN_STT",
-          "value": "5"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "2270"
+          "value": "100"
         },
         {
           "alias": "PAN_T",
-          "value": "5"
+          "value": "19"
         },
         {
           "alias": "PAN_TWL",
-          "value": "5"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "5"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
-          "value": "2270"
+          "value": "100"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "2270"
+          "value": "100"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "2270"
+          "value": "100"
         }
       ],
       "serialNumbers": {
@@ -1859,7 +2350,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-BACK_Back_High Cabinet_SwoodDesign_1_1_panel-02.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Back Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -1868,24 +2359,145 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "bd786b7e-37a2-491d-8150-2be2925a569d",
-      "name": "Bottom_Doors_SwoodDesign_1",
+      "ID": "75dead2b-cf69-46e3-949e-3eecb96935c1",
+      "name": "Front_Doors_SwoodDesign_1",
       "programs": [],
       "stocks": [
-        "bd786b7e-37a2-491d-8150-2be2925a569d.CORE"
+        "75dead2b-cf69-46e3-949e-3eecb96935c1.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
           "value": "False"
         },
         {
-          "alias": "isDamaged",
-          "value": "False"
+          "alias": "PAN_ISSS",
+          "value": "True"
         },
+        {
+          "alias": "PAN_L",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "50"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "50"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "50"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "50"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-03"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "b4b27245-01a1-4336-bfc1-ba75bf533100",
+      "name": "Bottom_Doors_SwoodDesign_1",
+      "programs": [],
+      "stocks": [
+        "b4b27245-01a1-4336-bfc1-ba75bf533100.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -1981,7 +2593,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PANEL",
             "type": "S",
-            "value": "panel-03"
+            "value": "panel-04"
           },
           {
             "alias": "NUM_PANEL_EXT",
@@ -1996,7 +2608,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Bottom_Doors_SwoodDesign_1_panel-03.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Bottom_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2005,26 +2617,147 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
-      "name": "Back_Doors_SwoodDesign_1",
-      "programs": [
-        "Back_Doors_SwoodDesign_1_Milling_1_Default"
-      ],
+      "ID": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
+      "name": "Front Support_Doors_SwoodDesign_1",
+      "programs": [],
       "stocks": [
-        "69c1b82e-e865-4316-b0f1-37ad0d80f6d7.CORE"
+        "41ab1579-1b16-48ae-8e1b-05ca61b58f82.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
           "value": "False"
         },
         {
-          "alias": "isDamaged",
-          "value": "False"
+          "alias": "PAN_ISSS",
+          "value": "True"
         },
+        {
+          "alias": "PAN_L",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "100"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-05"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front Support_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
+      "name": "Back_Doors_SwoodDesign_1",
+      "programs": [
+        "Back_Doors_SwoodDesign_1_Milling_1_Default"
+      ],
+      "stocks": [
+        "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -2071,19 +2804,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_LWEB",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_STL",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_STT",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_STW",
@@ -2095,11 +2828,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_W",
@@ -2120,7 +2853,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PANEL",
             "type": "S",
-            "value": "panel-04"
+            "value": "panel-06"
           },
           {
             "alias": "NUM_PANEL_EXT",
@@ -2135,7 +2868,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Back_Doors_SwoodDesign_1_panel-04.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Back_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2144,28 +2877,283 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
+      "name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
+      "programs": [],
+      "stocks": [
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband1",
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband2",
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband3",
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband4"
+      ],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": "000:000:011:011"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1190"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "817"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "593"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "593"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "591"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-07"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
+      "name": "BACK_Back_High Cabinet_SwoodDesign_1_1",
+      "programs": [],
+      "stocks": [
+        "4008a4b0-280b-4cc0-9c51-1a3018b9f648.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "918"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "918"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "918"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "918"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "5"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "2270"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "5"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "5"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "5"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "2270"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "2270"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "2270"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-08"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-BACK_Back_High Cabinet_SwoodDesign_1_1_Défaut.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "name": "Bottom_High Cabinet_SwoodDesign_1",
       "programs": [
         "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "c8d3fd46-1b42-4170-a53e-96693d2e3c97.CORE"
+        "d237285f-73cc-47b3-a37d-5d05037a23c4.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "c8d3fd46-1b42-4170-a53e-96693d2e3c97.Edge Band1"
+        "d237285f-73cc-47b3-a37d-5d05037a23c4.Edge Band1"
       ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -2228,7 +3216,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STW",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PAN_T",
@@ -2248,573 +3236,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "599.000000000004"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-05"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Bottom_High Cabinet_SwoodDesign_1_panel-05.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "8970cf60-fed2-47f9-83a2-13685a5b7107",
-      "name": "Front Support_Doors_SwoodDesign_1",
-      "programs": [],
-      "stocks": [
-        "8970cf60-fed2-47f9-83a2-13685a5b7107.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "100"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-06"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front Support_Doors_SwoodDesign_1_panel-06.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b",
-      "name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-      "programs": [
-        "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "2209beec-bda8-440c-bd06-5204e635248b.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [
-        "2209beec-bda8-440c-bd06-5204e635248b.Edgeband1",
-        "2209beec-bda8-440c-bd06-5204e635248b.Edgeband2",
-        "2209beec-bda8-440c-bd06-5204e635248b.Edgeband3",
-        "2209beec-bda8-440c-bd06-5204e635248b.Edgeband4"
-      ],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:011:001:010"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "946"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "946"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "944"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "946"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "18.9999999999999"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "380.5"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "18.9999999999999"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "18.9999999999999"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "380.5"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "380.5"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "378.5"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-07"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-07.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24",
-      "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
-      "programs": [
-        "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "58469291-ac0f-48d9-9627-382448d04e24.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [
-        "58469291-ac0f-48d9-9627-382448d04e24.Edgeband1",
-        "58469291-ac0f-48d9-9627-382448d04e24.Edgeband2",
-        "58469291-ac0f-48d9-9627-382448d04e24.Edgeband3",
-        "58469291-ac0f-48d9-9627-382448d04e24.Edgeband4"
-      ],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "010:000:010:011"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "946"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1151.50000000002"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1149.50000000002"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1151.50000000002"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19.0000000000077"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "472.000000000004"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19.0000000000077"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19.0000000000077"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "1151.5"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "472.000000000004"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "470.000000000004"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-08"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-08.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "e26ca975-bd37-440f-828a-9020645b5772",
-      "name": "Front_Doors_SwoodDesign_1",
-      "programs": [],
-      "stocks": [
-        "e26ca975-bd37-440f-828a-9020645b5772.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "50"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "50"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "50"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "50"
+          "value": "599"
         }
       ],
       "serialNumbers": {
@@ -2838,7 +3264,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Doors_SwoodDesign_1_panel-09.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Bottom_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2847,32 +3273,24 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "name": "Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1",
       "programs": [],
       "stocks": [
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.CORE"
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband1",
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband2",
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband3",
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband4"
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband1",
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband2",
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband3",
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband4"
       ],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -2900,7 +3318,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -2928,7 +3346,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
@@ -2940,11 +3358,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -2980,7 +3398,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_panel-10.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2989,32 +3407,26 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7",
-      "name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
-      "programs": [],
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
+      "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
+      "programs": [
+        "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+      ],
       "stocks": [
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.CORE"
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband1",
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband2",
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband3",
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband4"
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband1",
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband2",
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband3",
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband4"
       ],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -3026,7 +3438,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "3"
+          "value": "4"
         },
         {
           "alias": "PAN_EBC_RB",
@@ -3038,433 +3450,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:000:011:011"
+          "value": "010:000:010:011"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1190"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "819"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "817"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "819"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "593"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "819"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "593"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "591"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-11"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_panel-11.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
-      "name": "Kickboard_Doors_SwoodDesign_1",
-      "programs": [
-        "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
-      ],
-      "stocks": [
-        "6d91b260-f193-4705-bf4d-1db0e6f80b01.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "100"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-12"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Kickboard_Doors_SwoodDesign_1_panel-12.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
-      "name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1",
-      "programs": [
-        "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "70517489-81c2-4a4f-a058-67fbb8b1e8c0.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "908"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "908"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "908"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "908"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "585.000000000004"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19.0000000000001"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "585"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "585.000000000004"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "585.000000000004"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-13"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_panel-13.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448",
-      "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
-      "programs": [
-        "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "2222acd5-58ea-4b15-89f5-37af75f39448.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [
-        "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband1",
-        "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband2",
-        "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband3",
-        "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband4"
-      ],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:001:001:011"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -3492,11 +3482,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "PAN_T",
@@ -3504,11 +3494,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -3516,11 +3506,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "470.000000000033"
+          "value": "470"
         }
       ],
       "serialNumbers": {
@@ -3529,7 +3519,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PANEL",
             "type": "S",
-            "value": "panel-14"
+            "value": "panel-11"
           },
           {
             "alias": "NUM_PANEL_EXT",
@@ -3544,7 +3534,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-14.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3553,24 +3543,18 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
-      "name": "Kickboard_High Cabinet_SwoodDesign_1",
-      "programs": [],
+      "ID": "953e54b7-4b1b-4e4c-9870-649375933635",
+      "name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1",
+      "programs": [
+        "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+      ],
       "stocks": [
-        "12b37dcf-c56e-4af4-94fd-e900a7abfae3.CORE"
+        "953e54b7-4b1b-4e4c-9870-649375933635.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -3613,19 +3597,150 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "950"
+          "value": "908"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "950.000000000001"
+          "value": "908"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "950.000000000001"
+          "value": "908"
         },
         {
           "alias": "PAN_STL",
-          "value": "950.000000000001"
+          "value": "908"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "585"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "585"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "585"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "585"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-13"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
+      "name": "Kickboard_Doors_SwoodDesign_1",
+      "programs": [
+        "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
+      ],
+      "stocks": [
+        "afc9f3ad-53f9-4963-83c1-b195ef6a1e21.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1200"
         },
         {
           "alias": "PAN_STT",
@@ -3681,7 +3796,272 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/panels/panel-Kickboard_High Cabinet_SwoodDesign_1_panel-15.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Kickboard_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
+      "name": "Kickboard_High Cabinet_SwoodDesign_1",
+      "programs": [],
+      "stocks": [
+        "49ccb679-26d3-446a-97a1-2ce33a6b796a.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "950"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "950"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "950"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "950"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "100"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-16"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Kickboard_High Cabinet_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
+      "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
+      "programs": [
+        "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+      ],
+      "stocks": [
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband1",
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband2",
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband3",
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband4"
+      ],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": "000:001:001:011"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "946"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1151.5"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1149.5"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1151.5"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "472"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "1151.5"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "472"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "470"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-17"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/panels/panel-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3694,8 +4074,8 @@ const reportDataRaw ={
   "processZones": [],
   "stocks": [
     {
-      "ID": "7742325a-a432-4dc7-818f-115253e35f85.CORE",
-      "part": "7742325a-a432-4dc7-818f-115253e35f85",
+      "ID": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd.CORE",
+      "part": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -3752,11 +4132,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7.CORE",
-      "part": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
+      "ID": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d.CORE",
+      "part": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
       "material": "MDF 5mm",
       "messages": [],
       "variables": [
@@ -3766,7 +4147,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.377334299999985"
+          "value": "0.3773343"
         },
         {
           "alias": "ST_CPID",
@@ -3794,7 +4175,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "ST_N",
@@ -3802,7 +4183,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "ST_W",
@@ -3813,11 +4194,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "bd786b7e-37a2-491d-8150-2be2925a569d.CORE",
-      "part": "bd786b7e-37a2-491d-8150-2be2925a569d",
+      "ID": "b4b27245-01a1-4336-bfc1-ba75bf533100.CORE",
+      "part": "b4b27245-01a1-4336-bfc1-ba75bf533100",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -3874,11 +4256,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "8970cf60-fed2-47f9-83a2-13685a5b7107.CORE",
-      "part": "8970cf60-fed2-47f9-83a2-13685a5b7107",
+      "ID": "41ab1579-1b16-48ae-8e1b-05ca61b58f82.CORE",
+      "part": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -3935,11 +4318,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "e26ca975-bd37-440f-828a-9020645b5772.CORE",
-      "part": "e26ca975-bd37-440f-828a-9020645b5772",
+      "ID": "75dead2b-cf69-46e3-949e-3eecb96935c1.CORE",
+      "part": "75dead2b-cf69-46e3-949e-3eecb96935c1",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -3949,7 +4333,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.330030000000001"
+          "value": "0.33003"
         },
         {
           "alias": "ST_CPID",
@@ -3996,11 +4380,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.CORE",
-      "part": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.CORE",
+      "part": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4010,7 +4395,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.76830190000033"
+          "value": "2.7683019"
         },
         {
           "alias": "ST_CPID",
@@ -4046,7 +4431,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -4057,11 +4442,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7.CORE",
-      "part": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677.CORE",
+      "part": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4071,7 +4457,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.76830190000002"
+          "value": "2.7683019"
         },
         {
           "alias": "ST_CPID",
@@ -4107,7 +4493,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -4118,11 +4504,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "6d91b260-f193-4705-bf4d-1db0e6f80b01.CORE",
-      "part": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
+      "ID": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21.CORE",
+      "part": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4179,11 +4566,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d.CORE",
-      "part": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
+      "ID": "4008a4b0-280b-4cc0-9c51-1a3018b9f648.CORE",
+      "part": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
       "material": "MDF 5mm",
       "messages": [],
       "variables": [
@@ -4193,7 +4581,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.729351000000001"
+          "value": "0.729351"
         },
         {
           "alias": "ST_CPID",
@@ -4240,11 +4628,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "c8d3fd46-1b42-4170-a53e-96693d2e3c97.CORE",
-      "part": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "ID": "d237285f-73cc-47b3-a37d-5d05037a23c4.CORE",
+      "part": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4254,7 +4643,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.10536000000002"
+          "value": "3.10536"
         },
         {
           "alias": "ST_CPID",
@@ -4294,18 +4683,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000004"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b.CORE",
-      "part": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c.CORE",
+      "part": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4315,7 +4705,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.05173209999999"
+          "value": "2.0517321"
         },
         {
           "alias": "ST_CPID",
@@ -4351,7 +4741,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -4362,11 +4752,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24.CORE",
-      "part": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252.CORE",
+      "part": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4376,68 +4767,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.09799560000132"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": "CORE"
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "1151.50000000002"
-        },
-        {
-          "alias": "ST_N",
-          "value": "CORE"
-        },
-        {
-          "alias": "ST_T",
-          "value": "19.0000000000077"
-        },
-        {
-          "alias": "ST_W",
-          "value": "472.000000000004"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": null
-    },
-    {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448.CORE",
-      "part": "2222acd5-58ea-4b15-89f5-37af75f39448",
-      "material": "Beech 19mm",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "3.0979956000015"
+          "value": "3.097995600004"
         },
         {
           "alias": "ST_CPID",
@@ -4473,22 +4803,23 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "ST_W",
-          "value": "472.000000000033"
+          "value": "472"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "12b37dcf-c56e-4af4-94fd-e900a7abfae3.CORE",
-      "part": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88.CORE",
+      "part": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4498,7 +4829,69 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.541500000000001"
+          "value": "3.097995600005"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": "CORE"
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "4"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "1151.5"
+        },
+        {
+          "alias": "ST_N",
+          "value": "CORE"
+        },
+        {
+          "alias": "ST_T",
+          "value": "19"
+        },
+        {
+          "alias": "ST_W",
+          "value": "472"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": null,
+      "multiBodyStockVariables": null
+    },
+    {
+      "ID": "49ccb679-26d3-446a-97a1-2ce33a6b796a.CORE",
+      "part": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
+      "material": "Beech 19mm",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.5415"
         },
         {
           "alias": "ST_CPID",
@@ -4526,7 +4919,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "950.000000000001"
+          "value": "950"
         },
         {
           "alias": "ST_N",
@@ -4545,11 +4938,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "70517489-81c2-4a4f-a058-67fbb8b1e8c0.CORE",
-      "part": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
+      "ID": "953e54b7-4b1b-4e4c-9870-649375933635.CORE",
+      "part": "953e54b7-4b1b-4e4c-9870-649375933635",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -4559,7 +4953,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.02772600000004"
+          "value": "3.027726"
         },
         {
           "alias": "ST_CPID",
@@ -4595,28 +4989,29 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "ST_W",
-          "value": "585.000000000004"
+          "value": "585"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     }
   ],
   "parts": [
     {
-      "ID": "7742325a-a432-4dc7-818f-115253e35f85",
+      "ID": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
       "programs": [],
       "stocks": [
-        "7742325a-a432-4dc7-818f-115253e35f85.CORE"
+        "4441de20-c3a1-43d2-b2e6-2d0554b46bcd.CORE"
       ],
-      "panel": "7742325a-a432-4dc7-818f-115253e35f85",
+      "panel": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -4658,7 +5053,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "7742325a-a432-4dc7-818f-115253e35f85"
+          "value": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd"
         },
         {
           "alias": "Hardware",
@@ -4735,7 +5130,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-1"
+            "value": "part-2"
           }
         ]
       },
@@ -4747,7 +5142,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Back Support_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Back Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4828,14 +5223,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
+      "ID": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
       "programs": [
         "Back_Doors_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "69c1b82e-e865-4316-b0f1-37ad0d80f6d7.CORE"
+        "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d.CORE"
       ],
-      "panel": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
+      "panel": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -4877,7 +5272,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7"
+          "value": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d"
         },
         {
           "alias": "Hardware",
@@ -4954,7 +5349,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-4"
+            "value": "part-6"
           }
         ]
       },
@@ -4966,7 +5361,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Back_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Back_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5032,12 +5427,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "bd786b7e-37a2-491d-8150-2be2925a569d",
+      "ID": "b4b27245-01a1-4336-bfc1-ba75bf533100",
       "programs": [],
       "stocks": [
-        "bd786b7e-37a2-491d-8150-2be2925a569d.CORE"
+        "b4b27245-01a1-4336-bfc1-ba75bf533100.CORE"
       ],
-      "panel": "bd786b7e-37a2-491d-8150-2be2925a569d",
+      "panel": "b4b27245-01a1-4336-bfc1-ba75bf533100",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -5079,7 +5474,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "bd786b7e-37a2-491d-8150-2be2925a569d"
+          "value": "b4b27245-01a1-4336-bfc1-ba75bf533100"
         },
         {
           "alias": "Hardware",
@@ -5156,7 +5551,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-3"
+            "value": "part-4"
           }
         ]
       },
@@ -5168,7 +5563,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Bottom_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Bottom_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5234,12 +5629,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "8970cf60-fed2-47f9-83a2-13685a5b7107",
+      "ID": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
       "programs": [],
       "stocks": [
-        "8970cf60-fed2-47f9-83a2-13685a5b7107.CORE"
+        "41ab1579-1b16-48ae-8e1b-05ca61b58f82.CORE"
       ],
-      "panel": "8970cf60-fed2-47f9-83a2-13685a5b7107",
+      "panel": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -5281,7 +5676,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "8970cf60-fed2-47f9-83a2-13685a5b7107"
+          "value": "41ab1579-1b16-48ae-8e1b-05ca61b58f82"
         },
         {
           "alias": "Hardware",
@@ -5358,7 +5753,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-6"
+            "value": "part-5"
           }
         ]
       },
@@ -5370,7 +5765,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front Support_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5451,12 +5846,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "e26ca975-bd37-440f-828a-9020645b5772",
+      "ID": "75dead2b-cf69-46e3-949e-3eecb96935c1",
       "programs": [],
       "stocks": [
-        "e26ca975-bd37-440f-828a-9020645b5772.CORE"
+        "75dead2b-cf69-46e3-949e-3eecb96935c1.CORE"
       ],
-      "panel": "e26ca975-bd37-440f-828a-9020645b5772",
+      "panel": "75dead2b-cf69-46e3-949e-3eecb96935c1",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -5498,7 +5893,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "e26ca975-bd37-440f-828a-9020645b5772"
+          "value": "75dead2b-cf69-46e3-949e-3eecb96935c1"
         },
         {
           "alias": "Hardware",
@@ -5575,7 +5970,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-9"
+            "value": "part-3"
           }
         ]
       },
@@ -5587,7 +5982,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5663,12 +6058,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "programs": [],
       "stocks": [
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.CORE"
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.CORE"
       ],
-      "panel": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "panel": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -5710,7 +6105,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248"
+          "value": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40"
         },
         {
           "alias": "Hardware",
@@ -5730,7 +6125,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "7.72132817462246"
+          "value": "7.721328174622"
         },
         {
           "alias": "MAT",
@@ -5799,7 +6194,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5865,12 +6260,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "programs": [],
       "stocks": [
-        "0db47bfc-679a-4af9-a044-9943de9cfec7.CORE"
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677.CORE"
       ],
-      "panel": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "panel": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -5912,7 +6307,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "0db47bfc-679a-4af9-a044-9943de9cfec7"
+          "value": "5d2b0064-4ca6-4e9c-9027-4a783050e677"
         },
         {
           "alias": "Hardware",
@@ -5932,7 +6327,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "7.72132817462246"
+          "value": "7.721328174622"
         },
         {
           "alias": "MAT",
@@ -5989,7 +6384,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-11"
+            "value": "part-7"
           }
         ]
       },
@@ -6001,7 +6396,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -6067,14 +6462,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
+      "ID": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
       "programs": [
         "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
       ],
       "stocks": [
-        "6d91b260-f193-4705-bf4d-1db0e6f80b01.CORE"
+        "afc9f3ad-53f9-4963-83c1-b195ef6a1e21.CORE"
       ],
-      "panel": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
+      "panel": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -6116,7 +6511,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "6d91b260-f193-4705-bf4d-1db0e6f80b01"
+          "value": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21"
         },
         {
           "alias": "Hardware",
@@ -6193,7 +6588,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-12"
+            "value": "part-15"
           }
         ]
       },
@@ -6205,7 +6600,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Kickboard_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Kickboard_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -6271,12 +6666,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
+      "ID": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
       "programs": [],
       "stocks": [
-        "2cd1eba1-dc76-4eaf-921b-5b053d120e2d.CORE"
+        "4008a4b0-280b-4cc0-9c51-1a3018b9f648.CORE"
       ],
-      "panel": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
+      "panel": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -6318,7 +6713,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d"
+          "value": "4008a4b0-280b-4cc0-9c51-1a3018b9f648"
         },
         {
           "alias": "Hardware",
@@ -6395,7 +6790,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-2"
+            "value": "part-8"
           }
         ]
       },
@@ -6407,7 +6802,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-BACK_Back_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-BACK_Back_High Cabinet_SwoodDesign_1_1_Défaut.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -6463,14 +6858,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "ID": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "programs": [
         "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "c8d3fd46-1b42-4170-a53e-96693d2e3c97.CORE"
+        "d237285f-73cc-47b3-a37d-5d05037a23c4.CORE"
       ],
-      "panel": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "panel": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -6512,7 +6907,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "c8d3fd46-1b42-4170-a53e-96693d2e3c97"
+          "value": "d237285f-73cc-47b3-a37d-5d05037a23c4"
         },
         {
           "alias": "Hardware",
@@ -6589,7 +6984,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-5"
+            "value": "part-9"
           }
         ]
       },
@@ -6601,7 +6996,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Bottom_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Bottom_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -6672,14 +7067,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "programs": [
         "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "2209beec-bda8-440c-bd06-5204e635248b.CORE"
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c.CORE"
       ],
-      "panel": "2209beec-bda8-440c-bd06-5204e635248b",
+      "panel": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -6721,7 +7116,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2209beec-bda8-440c-bd06-5204e635248b"
+          "value": "09b0b955-72c9-4a58-a61f-548c22a0d08c"
         },
         {
           "alias": "Hardware",
@@ -6741,7 +7136,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "5.87950722128562"
+          "value": "5.879507221286"
         },
         {
           "alias": "MAT",
@@ -6757,7 +7152,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1.SLDPRT"
+          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1.sldprt"
         },
         {
           "alias": "PLM_ID",
@@ -6798,7 +7193,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-7"
+            "value": "part-1"
           }
         ]
       },
@@ -6810,7 +7205,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -6876,14 +7271,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "programs": [
         "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "58469291-ac0f-48d9-9627-382448d04e24.CORE"
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252.CORE"
       ],
-      "panel": "58469291-ac0f-48d9-9627-382448d04e24",
+      "panel": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -6925,7 +7320,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "58469291-ac0f-48d9-9627-382448d04e24"
+          "value": "a577136a-ef18-4a55-861b-9fa4f4f1a252"
         },
         {
           "alias": "Hardware",
@@ -6945,7 +7340,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "4.53994517462246"
+          "value": "4.539945174622"
         },
         {
           "alias": "MAT",
@@ -6961,7 +7356,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1.SLDPRT"
+          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1.sldprt"
         },
         {
           "alias": "PLM_ID",
@@ -7002,7 +7397,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-8"
+            "value": "part-11"
           }
         ]
       },
@@ -7014,7 +7409,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -7090,14 +7485,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "programs": [
         "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "2222acd5-58ea-4b15-89f5-37af75f39448.CORE"
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88.CORE"
       ],
-      "panel": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "panel": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -7139,7 +7534,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2222acd5-58ea-4b15-89f5-37af75f39448"
+          "value": "5e3b1588-0e8f-4116-ac22-c35a8e01be88"
         },
         {
           "alias": "Hardware",
@@ -7159,7 +7554,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "4.53994517462246"
+          "value": "4.539945174622"
         },
         {
           "alias": "MAT",
@@ -7175,7 +7570,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1.SLDPRT"
+          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\High Cabinet_SwoodDesign_1\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1.sldprt"
         },
         {
           "alias": "PLM_ID",
@@ -7216,7 +7611,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-14"
+            "value": "part-17"
           }
         ]
       },
@@ -7228,7 +7623,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -7304,12 +7699,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
+      "ID": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
       "programs": [],
       "stocks": [
-        "12b37dcf-c56e-4af4-94fd-e900a7abfae3.CORE"
+        "49ccb679-26d3-446a-97a1-2ce33a6b796a.CORE"
       ],
-      "panel": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
+      "panel": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -7351,7 +7746,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "12b37dcf-c56e-4af4-94fd-e900a7abfae3"
+          "value": "49ccb679-26d3-446a-97a1-2ce33a6b796a"
         },
         {
           "alias": "Hardware",
@@ -7428,7 +7823,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-15"
+            "value": "part-16"
           }
         ]
       },
@@ -7440,7 +7835,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Kickboard_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Kickboard_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -7511,14 +7906,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
+      "ID": "953e54b7-4b1b-4e4c-9870-649375933635",
       "programs": [
         "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "70517489-81c2-4a4f-a058-67fbb8b1e8c0.CORE"
+        "953e54b7-4b1b-4e4c-9870-649375933635.CORE"
       ],
-      "panel": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
+      "panel": "953e54b7-4b1b-4e4c-9870-649375933635",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -7560,7 +7955,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "70517489-81c2-4a4f-a058-67fbb8b1e8c0"
+          "value": "953e54b7-4b1b-4e4c-9870-649375933635"
         },
         {
           "alias": "Hardware",
@@ -7649,7 +8044,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/part/part-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/parts/part-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -7705,7 +8100,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "07cca7f1-caf0-44a8-9302-3d6431f7af8a",
+      "ID": "bc70c8a5-8295-4354-8692-398a177b4550",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -7750,7 +8145,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "07cca7f1-caf0-44a8-9302-3d6431f7af8a"
+          "value": "bc70c8a5-8295-4354-8692-398a177b4550"
         },
         {
           "alias": "Hardware",
@@ -7770,7 +8165,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "2.59349999999999"
+          "value": "2.5935"
         },
         {
           "alias": "MAT",
@@ -7786,7 +8181,1075 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 1 Sheet 1^SwoodNesting.SLDPRT"
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 1 Sheet 1^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-25"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "Beech 19mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "2.59"
+        }
+      ]
+    },
+    {
+      "ID": "4f8fafa2-4f95-42e2-982b-01fb6df830fe",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "4f8fafa2-4f95-42e2-982b-01fb6df830fe"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "34.941"
+        },
+        {
+          "alias": "MAT",
+          "value": "Beech 19mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 1 Sheet 2^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 1 Sheet 2^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-18"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "Beech 19mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "34.94"
+        }
+      ]
+    },
+    {
+      "ID": "7e4b8823-3f0e-4d96-bc68-e817e330ac6e",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "7e4b8823-3f0e-4d96-bc68-e817e330ac6e"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "50.90328"
+        },
+        {
+          "alias": "MAT",
+          "value": "MDF 19mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 1 Sheet 3^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 1 Sheet 3^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-14"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "MDF 19mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "50.90"
+        }
+      ]
+    },
+    {
+      "ID": "fd084ca7-448c-44de-a014-c438b8fe591f",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "fd084ca7-448c-44de-a014-c438b8fe591f"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "5.31"
+        },
+        {
+          "alias": "MAT",
+          "value": "MDF 5mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 1 Sheet 4^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 1 Sheet 4^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-22"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "MDF 5mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "5.31"
+        }
+      ]
+    },
+    {
+      "ID": "c3805ce3-af23-4e35-9a5b-a233b36e49a9",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "c3805ce3-af23-4e35-9a5b-a233b36e49a9"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "15.3525"
+        },
+        {
+          "alias": "MAT",
+          "value": "MDF 5mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 1 Sheet 5^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 1 Sheet 5^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-24"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "MDF 5mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "15.35"
+        }
+      ]
+    },
+    {
+      "ID": "037b44b7-6460-4796-bb28-9b86b7decc38",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "037b44b7-6460-4796-bb28-9b86b7decc38"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "1.0147805"
+        },
+        {
+          "alias": "MAT",
+          "value": "Beech 19mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 2 Sheet 1^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 2 Sheet 1^SwoodNesting.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-21"
+          }
+        ]
+      },
+      "heritedVariables": null,
+      "typedObjectVariables": null,
+      "documents": null,
+      "swcps": [
+        {
+          "name": "Cost",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "CreatedBy",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Finish",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "Beech 19mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Revision",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "Weight",
+          "type": "Text",
+          "value": "1.01"
+        }
+      ]
+    },
+    {
+      "ID": "15b0cae8-b233-4648-867a-30f3ace93ca6",
+      "programs": [],
+      "stocks": null,
+      "panel": null,
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "15b0cae8-b233-4648-867a-30f3ace93ca6"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "6.49116"
+        },
+        {
+          "alias": "MAT",
+          "value": "Beech 19mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Offcut 2 Sheet 2^SwoodNesting"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 2 Sheet 2^SwoodNesting.SLDPRT"
         },
         {
           "alias": "PLM_ID",
@@ -7878,12 +9341,12 @@ const reportDataRaw ={
         {
           "name": "Weight",
           "type": "Text",
-          "value": "2.59"
+          "value": "6.49"
         }
       ]
     },
     {
-      "ID": "1e734f00-58e8-445c-b08e-731a5ef1bb87",
+      "ID": "b0e9e21b-19f0-4344-9314-90c84c790549",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -7928,7 +9391,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "1e734f00-58e8-445c-b08e-731a5ef1bb87"
+          "value": "b0e9e21b-19f0-4344-9314-90c84c790549"
         },
         {
           "alias": "Hardware",
@@ -7948,185 +9411,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "34.941"
-        },
-        {
-          "alias": "MAT",
-          "value": "Beech 19mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 1 Sheet 2^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 1 Sheet 2^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-16"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "Beech 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "34.94"
-        }
-      ]
-    },
-    {
-      "ID": "762282f6-905c-42a3-b778-aa62f8bb303a",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "762282f6-905c-42a3-b778-aa62f8bb303a"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "50.90328"
+          "value": "0.16872"
         },
         {
           "alias": "MAT",
@@ -8134,7 +9419,7 @@ const reportDataRaw ={
         },
         {
           "alias": "NAME",
-          "value": "Offcut 1 Sheet 3^SwoodNesting"
+          "value": "Offcut 2 Sheet 3^SwoodNesting"
         },
         {
           "alias": "NB",
@@ -8142,185 +9427,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 1 Sheet 3^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-24"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "MDF 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "50.90"
-        }
-      ]
-    },
-    {
-      "ID": "8b294336-599b-4517-be8c-6c9b640f9fe5",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "8b294336-599b-4517-be8c-6c9b640f9fe5"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "5.30999999999999"
-        },
-        {
-          "alias": "MAT",
-          "value": "MDF 5mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 1 Sheet 4^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 1 Sheet 4^SwoodNesting.SLDPRT"
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 2 Sheet 3^SwoodNesting.SLDPRT"
         },
         {
           "alias": "PLM_ID",
@@ -8397,7 +9504,7 @@ const reportDataRaw ={
         {
           "name": "Material",
           "type": "Text",
-          "value": "MDF 5mm"
+          "value": "MDF 19mm"
         },
         {
           "name": "PanelID",
@@ -8412,12 +9519,12 @@ const reportDataRaw ={
         {
           "name": "Weight",
           "type": "Text",
-          "value": "5.31"
+          "value": "0.17"
         }
       ]
     },
     {
-      "ID": "06443ce7-dea8-444a-b0e2-1dd0c215eace",
+      "ID": "0b94ea6f-f593-4a10-bb65-1d2592cc78f4",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -8462,7 +9569,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "06443ce7-dea8-444a-b0e2-1dd0c215eace"
+          "value": "0b94ea6f-f593-4a10-bb65-1d2592cc78f4"
         },
         {
           "alias": "Hardware",
@@ -8482,7 +9589,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "15.3525"
+          "value": "6.356"
         },
         {
           "alias": "MAT",
@@ -8490,7 +9597,7 @@ const reportDataRaw ={
         },
         {
           "alias": "NAME",
-          "value": "Offcut 1 Sheet 5^SwoodNesting"
+          "value": "Offcut 2 Sheet 4^SwoodNesting"
         },
         {
           "alias": "NB",
@@ -8498,185 +9605,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 1 Sheet 5^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-17"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "MDF 5mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "15.35"
-        }
-      ]
-    },
-    {
-      "ID": "465a101e-ef30-4641-a590-8c358e7a07c9",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "465a101e-ef30-4641-a590-8c358e7a07c9"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "1.0147805"
-        },
-        {
-          "alias": "MAT",
-          "value": "Beech 19mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 2 Sheet 1^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 2 Sheet 1^SwoodNesting.SLDPRT"
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 2 Sheet 4^SwoodNesting.SLDPRT"
         },
         {
           "alias": "PLM_ID",
@@ -8753,540 +9682,6 @@ const reportDataRaw ={
         {
           "name": "Material",
           "type": "Text",
-          "value": "Beech 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "1.01"
-        }
-      ]
-    },
-    {
-      "ID": "b85f4abe-68dd-49e7-ab78-163407a84d75",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "b85f4abe-68dd-49e7-ab78-163407a84d75"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "6.49116000000001"
-        },
-        {
-          "alias": "MAT",
-          "value": "Beech 19mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 2 Sheet 2^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 2 Sheet 2^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-22"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "Beech 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "6.49"
-        }
-      ]
-    },
-    {
-      "ID": "91b09961-6d74-4702-9ac9-a48b936b47b2",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "91b09961-6d74-4702-9ac9-a48b936b47b2"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "0.16872"
-        },
-        {
-          "alias": "MAT",
-          "value": "MDF 19mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 2 Sheet 3^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 2 Sheet 3^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-21"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "MDF 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Revision",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Weight",
-          "type": "Text",
-          "value": "0.17"
-        }
-      ]
-    },
-    {
-      "ID": "38730ebb-ed23-4933-b4f6-7b4ad2ad3283",
-      "programs": [],
-      "stocks": null,
-      "panel": null,
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "38730ebb-ed23-4933-b4f6-7b4ad2ad3283"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "6.356"
-        },
-        {
-          "alias": "MAT",
-          "value": "MDF 5mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Offcut 2 Sheet 4^SwoodNesting"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 2 Sheet 4^SwoodNesting.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-25"
-          }
-        ]
-      },
-      "heritedVariables": null,
-      "typedObjectVariables": null,
-      "documents": null,
-      "swcps": [
-        {
-          "name": "Cost",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "CreatedBy",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Finish",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "Material",
-          "type": "Text",
           "value": "MDF 5mm"
         },
         {
@@ -9307,7 +9702,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "37260e43-aa44-404d-978b-3005b6621f38",
+      "ID": "73ecb223-4361-468f-be3b-c191bd96a1bc",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -9352,7 +9747,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "37260e43-aa44-404d-978b-3005b6621f38"
+          "value": "73ecb223-4361-468f-be3b-c191bd96a1bc"
         },
         {
           "alias": "Hardware",
@@ -9388,7 +9783,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx38704\\VC~~\\SwoodNesting\\Offcut 2 Sheet 5^SwoodNesting.SLDPRT"
+          "value": "C:\\Users\\RomelCumare\\AppData\\Local\\Temp\\swx27400\\VC~~\\SwoodNesting\\Offcut 2 Sheet 5^SwoodNesting.SLDPRT"
         },
         {
           "alias": "PLM_ID",
@@ -9429,7 +9824,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-18"
+            "value": "part-12"
           }
         ]
       },
@@ -9487,7 +9882,7 @@ const reportDataRaw ={
   ],
   "assemblies": [
     {
-      "ID": "63f4874b-b8be-43c4-b14c-3c0b59cc257c",
+      "ID": "4f982af6-09a1-4c2d-b5bf-a85d6dae39d8",
       "messages": [],
       "variables": [
         {
@@ -9528,7 +9923,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "63f4874b-b8be-43c4-b14c-3c0b59cc257c"
+          "value": "4f982af6-09a1-4c2d-b5bf-a85d6dae39d8"
         },
         {
           "alias": "Hardware",
@@ -9543,6 +9938,10 @@ const reportDataRaw ={
           "value": "False"
         },
         {
+          "alias": "MASS",
+          "value": "224.960672862358"
+        },
+        {
           "alias": "NAME",
           "value": "SwoodNesting"
         },
@@ -9552,7 +9951,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PATH",
-          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodNesting.SLDASM"
+          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodNesting.sldasm"
         },
         {
           "alias": "PLM_ID",
@@ -9601,81 +10000,81 @@ const reportDataRaw ={
         "SwoodNesting_Sheet 5_5_Default"
       ],
       "parts": [
-        "7742325a-a432-4dc7-818f-115253e35f85",
-        "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
-        "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
-        "bd786b7e-37a2-491d-8150-2be2925a569d",
-        "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
-        "8970cf60-fed2-47f9-83a2-13685a5b7107",
-        "e26ca975-bd37-440f-828a-9020645b5772",
-        "2209beec-bda8-440c-bd06-5204e635248b",
-        "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
-        "58469291-ac0f-48d9-9627-382448d04e24",
-        "0db47bfc-679a-4af9-a044-9943de9cfec7",
-        "2222acd5-58ea-4b15-89f5-37af75f39448",
-        "6d91b260-f193-4705-bf4d-1db0e6f80b01",
-        "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
-        "70517489-81c2-4a4f-a058-67fbb8b1e8c0"
+        "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
+        "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
+        "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
+        "b4b27245-01a1-4336-bfc1-ba75bf533100",
+        "d237285f-73cc-47b3-a37d-5d05037a23c4",
+        "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
+        "75dead2b-cf69-46e3-949e-3eecb96935c1",
+        "09b0b955-72c9-4a58-a61f-548c22a0d08c",
+        "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
+        "a577136a-ef18-4a55-861b-9fa4f4f1a252",
+        "5d2b0064-4ca6-4e9c-9027-4a783050e677",
+        "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
+        "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
+        "49ccb679-26d3-446a-97a1-2ce33a6b796a",
+        "953e54b7-4b1b-4e4c-9870-649375933635"
       ],
       "partsRefs": [
         {
-          "ID": "7742325a-a432-4dc7-818f-115253e35f85",
+          "ID": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
           "count": 1
         },
         {
-          "ID": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
+          "ID": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
           "count": 1
         },
         {
-          "ID": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
+          "ID": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
           "count": 1
         },
         {
-          "ID": "bd786b7e-37a2-491d-8150-2be2925a569d",
+          "ID": "b4b27245-01a1-4336-bfc1-ba75bf533100",
           "count": 1
         },
         {
-          "ID": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+          "ID": "d237285f-73cc-47b3-a37d-5d05037a23c4",
           "count": 1
         },
         {
-          "ID": "8970cf60-fed2-47f9-83a2-13685a5b7107",
+          "ID": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
           "count": 1
         },
         {
-          "ID": "e26ca975-bd37-440f-828a-9020645b5772",
+          "ID": "75dead2b-cf69-46e3-949e-3eecb96935c1",
           "count": 1
         },
         {
-          "ID": "2209beec-bda8-440c-bd06-5204e635248b",
+          "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
           "count": 3
         },
         {
-          "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+          "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
           "count": 1
         },
         {
-          "ID": "58469291-ac0f-48d9-9627-382448d04e24",
+          "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
           "count": 1
         },
         {
-          "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+          "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
           "count": 1
         },
         {
-          "ID": "2222acd5-58ea-4b15-89f5-37af75f39448",
+          "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
           "count": 1
         },
         {
-          "ID": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
+          "ID": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
           "count": 1
         },
         {
-          "ID": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
+          "ID": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
           "count": 1
         },
         {
-          "ID": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
+          "ID": "953e54b7-4b1b-4e4c-9870-649375933635",
           "count": 1
         }
       ],
@@ -9693,8 +10092,8 @@ const reportDataRaw ={
   ],
   "edgebands": [
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband1",
-      "panel": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband1",
+      "panel": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -9755,11 +10154,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband2",
-      "panel": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband2",
+      "panel": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -9820,11 +10223,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband3",
-      "panel": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband3",
+      "panel": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -9885,11 +10292,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248.Edgeband4",
-      "panel": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "ID": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40.Edgeband4",
+      "panel": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -9950,11 +10361,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband1",
-      "panel": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband1",
+      "panel": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10015,11 +10430,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband2",
-      "panel": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband2",
+      "panel": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10080,11 +10499,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband3",
-      "panel": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband3",
+      "panel": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10145,11 +10568,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "0db47bfc-679a-4af9-a044-9943de9cfec7.Edgeband4",
-      "panel": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "ID": "5d2b0064-4ca6-4e9c-9027-4a783050e677.Edgeband4",
+      "panel": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10210,11 +10637,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "c8d3fd46-1b42-4170-a53e-96693d2e3c97.Edge Band1",
-      "panel": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "ID": "d237285f-73cc-47b3-a37d-5d05037a23c4.Edge Band1",
+      "panel": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10275,11 +10706,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b.Edgeband1",
-      "panel": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband1",
+      "panel": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10340,11 +10775,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b.Edgeband2",
-      "panel": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband2",
+      "panel": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10405,11 +10844,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b.Edgeband3",
-      "panel": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband3",
+      "panel": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10470,11 +10913,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2209beec-bda8-440c-bd06-5204e635248b.Edgeband4",
-      "panel": "2209beec-bda8-440c-bd06-5204e635248b",
+      "ID": "09b0b955-72c9-4a58-a61f-548c22a0d08c.Edgeband4",
+      "panel": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10535,11 +10982,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24.Edgeband1",
-      "panel": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband1",
+      "panel": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10568,7 +11019,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -10600,11 +11051,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24.Edgeband2",
-      "panel": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband2",
+      "panel": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10633,7 +11088,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "EB_N",
@@ -10665,11 +11120,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24.Edgeband3",
-      "panel": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband3",
+      "panel": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10698,7 +11157,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -10730,11 +11189,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "58469291-ac0f-48d9-9627-382448d04e24.Edgeband4",
-      "panel": "58469291-ac0f-48d9-9627-382448d04e24",
+      "ID": "a577136a-ef18-4a55-861b-9fa4f4f1a252.Edgeband4",
+      "panel": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10763,7 +11226,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "EB_N",
@@ -10795,11 +11258,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband1",
-      "panel": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband1",
+      "panel": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10828,7 +11295,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -10860,11 +11327,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband2",
-      "panel": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband2",
+      "panel": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10925,11 +11396,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband3",
-      "panel": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband3",
+      "panel": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -10958,7 +11433,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -10990,11 +11465,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "2222acd5-58ea-4b15-89f5-37af75f39448.Edgeband4",
-      "panel": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "ID": "5e3b1588-0e8f-4116-ac22-c35a8e01be88.Edgeband4",
+      "panel": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -11055,7 +11534,11 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     }
   ],
   "edgebandMaterials": [
@@ -11065,6 +11548,10 @@ const reportDataRaw ={
         {
           "alias": "BAND_WIDTH",
           "value": "111"
+        },
+        {
+          "alias": "EBMAT_ALPHA_IDX",
+          "value": "A"
         },
         {
           "alias": "EBMAT_C",
@@ -11159,16 +11646,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -11204,7 +11703,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "7.50843450000006"
+          "value": "7.5084345"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -11216,7 +11715,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.142660255500011"
+          "value": "0.1426602555"
         },
         {
           "alias": "MAT_T",
@@ -11233,14 +11732,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "True"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -11278,16 +11769,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -11354,14 +11857,6 @@ const reportDataRaw ={
           "value": "False"
         },
         {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
-        },
-        {
           "alias": "PAINT",
           "value": "False"
         },
@@ -11397,16 +11892,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -11473,14 +11980,6 @@ const reportDataRaw ={
           "value": "False"
         },
         {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
-        },
-        {
           "alias": "PAINT",
           "value": "False"
         },
@@ -11516,16 +12015,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -11561,7 +12072,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "8.86357799999998"
+          "value": "8.863578"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -11569,11 +12080,11 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_LENGTH",
-          "value": "7804.99999999998"
+          "value": "7805"
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0443178899999998"
+          "value": "0.04431789"
         },
         {
           "alias": "MAT_T",
@@ -11590,14 +12101,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -11743,7 +12246,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PROGBY",
@@ -11751,7 +12254,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PROGCB",
@@ -11763,11 +12266,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -11783,11 +12286,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Back_Doors_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Back_Doors_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "129.212189704947"
+          "value": "129.212"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -11795,7 +12298,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "129.038189704947"
+          "value": "129.038"
         },
         {
           "alias": "PROGTYPE",
@@ -11812,7 +12315,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-1"
+            "value": "program-2"
           },
           {
             "alias": "NUM_SHEET",
@@ -11827,7 +12330,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Back_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Back_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -11838,7 +12341,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Back_Doors_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Back_Doors_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -11993,11 +12496,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -12013,19 +12516,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp"
         },
         {
           "alias": "PROGTPS",
-          "value": "82.2737228209488"
+          "value": "82.274"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0506666666666667"
+          "value": "0.051"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "82.2230561542821"
+          "value": "82.223"
         },
         {
           "alias": "PROGTYPE",
@@ -12042,7 +12545,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-5"
+            "value": "program-6"
           },
           {
             "alias": "NUM_SHEET",
@@ -12057,7 +12560,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Kickboard_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Kickboard_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12068,7 +12571,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -12207,7 +12710,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PROGBZ",
@@ -12223,11 +12726,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -12243,11 +12746,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "94.7330561542821"
+          "value": "94.733"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -12255,7 +12758,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "94.6430561542821"
+          "value": "94.643"
         },
         {
           "alias": "PROGTYPE",
@@ -12272,7 +12775,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-2"
+            "value": "program-3"
           },
           {
             "alias": "NUM_SHEET",
@@ -12287,7 +12790,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Bottom_High Cabinet_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12298,7 +12801,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -12442,7 +12945,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -12454,11 +12957,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -12474,19 +12977,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "83.6630561542821"
+          "value": "83.663"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0900000000000004"
+          "value": "0.09"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "83.5730561542821"
+          "value": "83.573"
         },
         {
           "alias": "PROGTYPE",
@@ -12503,7 +13006,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-3"
+            "value": "program-1"
           },
           {
             "alias": "NUM_SHEET",
@@ -12518,7 +13021,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12529,7 +13032,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -12556,7 +13059,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -12664,15 +13167,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "PROGBY",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000077"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -12684,11 +13187,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -12704,19 +13207,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "180.888606360551"
+          "value": "180.889"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "2.28317446507121"
+          "value": "2.283"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "178.60543189548"
+          "value": "178.605"
         },
         {
           "alias": "PROGTYPE",
@@ -12748,7 +13251,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12759,7 +13262,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -12786,7 +13289,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -12894,7 +13397,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "PROGBY",
@@ -12902,7 +13405,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -12914,11 +13417,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -12934,19 +13437,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "181.966339757609"
+          "value": "181.966"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "3.36090786212835"
+          "value": "3.361"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "178.605431895481"
+          "value": "178.605"
         },
         {
           "alias": "PROGTYPE",
@@ -12978,7 +13481,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12989,7 +13492,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -13128,11 +13631,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "585.000000000004"
+          "value": "585"
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -13144,11 +13647,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -13164,11 +13667,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "93.8930561542821"
+          "value": "93.893"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -13176,7 +13679,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "93.8030561542821"
+          "value": "93.803"
         },
         {
           "alias": "PROGTYPE",
@@ -13193,7 +13696,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-6"
+            "value": "program-5"
           },
           {
             "alias": "NUM_SHEET",
@@ -13208,7 +13711,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13219,7 +13722,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -13304,15 +13807,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEET_OFFCUTS_RATIO",
-          "value": "0.042202111111111"
+          "value": "0.042"
         },
         {
           "alias": "PROG_NSHEET_SCRAPS_RATIO",
-          "value": "0.329280444444441"
+          "value": "0.329"
         },
         {
           "alias": "PROG_NSHEET_WASTES_RATIO",
-          "value": "0.28707833333333"
+          "value": "0.287"
         },
         {
           "alias": "PROG_NSHEETQTY",
@@ -13320,7 +13823,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETSCRAPX",
-          "value": "92.9999999999995"
+          "value": "93"
         },
         {
           "alias": "PROG_NSHEETSCRAPY",
@@ -13332,15 +13835,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETSURFACEUSEDBYPARTS",
-          "value": "3.01823800000002"
+          "value": "3.018238"
         },
         {
           "alias": "PROG_NSHEETSURFACEUSEDBYSCRAPS",
-          "value": "1.48176199999998"
+          "value": "1.481762"
         },
         {
           "alias": "PROG_NSHEETWASTEAREA",
-          "value": "1.29185249999998"
+          "value": "1.2918525"
         },
         {
           "alias": "PROG_OFFCUTCOUNT",
@@ -13384,11 +13887,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -13404,19 +13907,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\SwoodNesting_Sheet 1_1_Default.iso"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\SwoodNesting_Sheet 1_1_Default.iso"
         },
         {
           "alias": "PROGTPS",
-          "value": "495.329077301087"
+          "value": "495.329"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "28.805861687295"
+          "value": "28.806"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "466.523215613792"
+          "value": "466.523"
         },
         {
           "alias": "PROGTYPE",
@@ -13448,7 +13951,7 @@ const reportDataRaw ={
           "type": "IMG_SHEET",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/sheets/nest-SwoodNesting_Sheet 1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/sheets/sheet-SwoodNesting_Default_Sheet 1_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13459,7 +13962,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/SwoodNesting_Sheet 1_1_Default.iso",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/SwoodNesting_Sheet 1_1_Default.iso",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -13541,15 +14044,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEET_OFFCUTS_RATIO",
-          "value": "0.484586666666667"
+          "value": "0.485"
         },
         {
           "alias": "PROG_NSHEET_SCRAPS_RATIO",
-          "value": "0.533629777777777"
+          "value": "0.534"
         },
         {
           "alias": "PROG_NSHEET_WASTES_RATIO",
-          "value": "0.0490431111111104"
+          "value": "0.049"
         },
         {
           "alias": "PROG_NSHEETQTY",
@@ -13577,7 +14080,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETWASTEAREA",
-          "value": "0.220693999999997"
+          "value": "0.220694"
         },
         {
           "alias": "PROG_OFFCUTCOUNT",
@@ -13621,11 +14124,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -13641,19 +14144,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\SwoodNesting_Sheet 2_2_Default.iso"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\SwoodNesting_Sheet 2_2_Default.iso"
         },
         {
           "alias": "PROGTPS",
-          "value": "259.526344486825"
+          "value": "259.526"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "12.2668832258232"
+          "value": "12.267"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "247.259461261002"
+          "value": "247.259"
         },
         {
           "alias": "PROGTYPE",
@@ -13685,7 +14188,7 @@ const reportDataRaw ={
           "type": "IMG_SHEET",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/sheets/nest-SwoodNesting_Sheet 2_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/sheets/sheet-SwoodNesting_Default_Sheet 2_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13696,7 +14199,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/SwoodNesting_Sheet 2_2_Default.iso",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/SwoodNesting_Sheet 2_2_Default.iso",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -13774,15 +14277,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEET_OFFCUTS_RATIO",
-          "value": "0.902983069067455"
+          "value": "0.903"
         },
         {
           "alias": "PROG_NSHEET_SCRAPS_RATIO",
-          "value": "0.922198333781241"
+          "value": "0.922"
         },
         {
           "alias": "PROG_NSHEET_WASTES_RATIO",
-          "value": "0.0192152647137866"
+          "value": "0.019"
         },
         {
           "alias": "PROG_NSHEETQTY",
@@ -13810,7 +14313,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETWASTEAREA",
-          "value": "0.0571999999999999"
+          "value": "0.0572"
         },
         {
           "alias": "PROG_OFFCUTCOUNT",
@@ -13854,11 +14357,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -13874,19 +14377,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\SwoodNesting_Sheet 3_3_Default.iso"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\SwoodNesting_Sheet 3_3_Default.iso"
         },
         {
           "alias": "PROGTPS",
-          "value": "81.517781433158"
+          "value": "81.518"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.27427969204377"
+          "value": "0.274"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "81.2435017411143"
+          "value": "81.244"
         },
         {
           "alias": "PROGTYPE",
@@ -13918,7 +14421,7 @@ const reportDataRaw ={
           "type": "IMG_SHEET",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/sheets/nest-SwoodNesting_Sheet 3_3.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/sheets/sheet-SwoodNesting_Default_Sheet 3_3.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13929,7 +14432,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/SwoodNesting_Sheet 3_3_Default.iso",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/SwoodNesting_Sheet 3_3_Default.iso",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -14006,15 +14509,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEET_OFFCUTS_RATIO",
-          "value": "0.518488888888889"
+          "value": "0.518"
         },
         {
           "alias": "PROG_NSHEET_SCRAPS_RATIO",
-          "value": "0.53692"
+          "value": "0.537"
         },
         {
           "alias": "PROG_NSHEET_WASTES_RATIO",
-          "value": "0.0184311111111113"
+          "value": "0.018"
         },
         {
           "alias": "PROG_NSHEETQTY",
@@ -14022,7 +14525,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETSCRAPX",
-          "value": "709.999999999999"
+          "value": "710"
         },
         {
           "alias": "PROG_NSHEETSCRAPY",
@@ -14042,7 +14545,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETWASTEAREA",
-          "value": "0.0829400000000007"
+          "value": "0.08294"
         },
         {
           "alias": "PROG_OFFCUTCOUNT",
@@ -14086,11 +14589,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -14106,11 +14609,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\SwoodNesting_Sheet 4_4_Default.iso"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\SwoodNesting_Sheet 4_4_Default.iso"
         },
         {
           "alias": "PROGTPS",
-          "value": "98.0838844212224"
+          "value": "98.084"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -14118,7 +14621,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "97.9968844212223"
+          "value": "97.997"
         },
         {
           "alias": "PROGTYPE",
@@ -14150,7 +14653,7 @@ const reportDataRaw ={
           "type": "IMG_SHEET",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/sheets/nest-SwoodNesting_Sheet 4_4.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/sheets/sheet-SwoodNesting_Default_Sheet 4_4.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14161,7 +14664,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/SwoodNesting_Sheet 4_4_Default.iso",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/SwoodNesting_Sheet 4_4_Default.iso",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -14238,15 +14741,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEET_OFFCUTS_RATIO",
-          "value": "0.748537777777778"
+          "value": "0.749"
         },
         {
           "alias": "PROG_NSHEET_SCRAPS_RATIO",
-          "value": "0.760422666666668"
+          "value": "0.76"
         },
         {
           "alias": "PROG_NSHEET_WASTES_RATIO",
-          "value": "0.0118848888888893"
+          "value": "0.012"
         },
         {
           "alias": "PROG_NSHEETQTY",
@@ -14274,7 +14777,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_NSHEETWASTEAREA",
-          "value": "0.053482000000002"
+          "value": "0.053482"
         },
         {
           "alias": "PROG_OFFCUTCOUNT",
@@ -14318,11 +14821,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs"
         },
         {
           "alias": "PROGID",
@@ -14338,19 +14841,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodNesting\\programs\\SwoodNesting_Sheet 5_5_Default.iso"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodNesting\\programs\\SwoodNesting_Sheet 5_5_Default.iso"
         },
         {
           "alias": "PROGTPS",
-          "value": "65.1138844212213"
+          "value": "65.114"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0870000000000004"
+          "value": "0.087"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "65.0268844212213"
+          "value": "65.027"
         },
         {
           "alias": "PROGTYPE",
@@ -14382,7 +14885,7 @@ const reportDataRaw ={
           "type": "IMG_SHEET",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/sheets/nest-SwoodNesting_Sheet 5_5.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/sheets/sheet-SwoodNesting_Default_Sheet 5_5.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14393,7 +14896,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/programs/SwoodNesting_Sheet 5_5_Default.iso",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/programs/SwoodNesting_Sheet 5_5_Default.iso",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -14406,7 +14909,7 @@ const reportDataRaw ={
   "programParts": [
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.1",
-      "part": "bd786b7e-37a2-491d-8150-2be2925a569d",
+      "part": "b4b27245-01a1-4336-bfc1-ba75bf533100",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14486,7 +14989,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Bottom_Doors_SwoodDesign_1_Sheet_1_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Bottom_Doors_SwoodDesign_1_Sheet_1_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14497,7 +15000,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Bottom_Doors_SwoodDesign_1_Sheet_1_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Bottom_Doors_SwoodDesign_1_Sheet_1_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14508,7 +15011,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.2",
-      "part": "58469291-ac0f-48d9-9627-382448d04e24",
+      "part": "a577136a-ef18-4a55-861b-9fa4f4f1a252",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14537,11 +15040,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.49999999999995"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -14588,7 +15091,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14599,7 +15102,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14610,7 +15113,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.3",
-      "part": "2222acd5-58ea-4b15-89f5-37af75f39448",
+      "part": "5e3b1588-0e8f-4116-ac22-c35a8e01be88",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14635,15 +15138,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELY",
-          "value": "1060.71214264282"
+          "value": "1060.712"
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.50000000000075"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -14690,7 +15193,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_3.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_3.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14701,7 +15204,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_3.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_3.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14712,7 +15215,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.4",
-      "part": "2209beec-bda8-440c-bd06-5204e635248b",
+      "part": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14741,7 +15244,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.49999999999995"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
@@ -14792,7 +15295,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_4.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_4.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14803,7 +15306,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_4.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_4.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14814,7 +15317,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.5",
-      "part": "2209beec-bda8-440c-bd06-5204e635248b",
+      "part": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14843,7 +15346,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.49999999999995"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
@@ -14894,7 +15397,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_5.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_5.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14905,7 +15408,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_5.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_5.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14916,7 +15419,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.6",
-      "part": "2209beec-bda8-440c-bd06-5204e635248b",
+      "part": "09b0b955-72c9-4a58-a61f-548c22a0d08c",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -14945,7 +15448,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.49999999999995"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
@@ -14996,7 +15499,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_6.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_6.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15007,7 +15510,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_6.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Sheet_1_Panel_6.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15018,7 +15521,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.7",
-      "part": "6d91b260-f193-4705-bf4d-1db0e6f80b01",
+      "part": "afc9f3ad-53f9-4963-83c1-b195ef6a1e21",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -15098,7 +15601,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Kickboard_Doors_SwoodDesign_1_Sheet_1_Panel_7.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Kickboard_Doors_SwoodDesign_1_Sheet_1_Panel_7.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15109,7 +15612,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Kickboard_Doors_SwoodDesign_1_Sheet_1_Panel_7.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Kickboard_Doors_SwoodDesign_1_Sheet_1_Panel_7.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15120,7 +15623,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 1_1_Default.8",
-      "part": "12b37dcf-c56e-4af4-94fd-e900a7abfae3",
+      "part": "49ccb679-26d3-446a-97a1-2ce33a6b796a",
       "program": "SwoodNesting_Sheet 1_1_Default",
       "variables": [
         {
@@ -15145,7 +15648,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELY",
-          "value": "1130.71214264282"
+          "value": "1130.712"
         },
         {
           "alias": "PROGPART_LABELZ",
@@ -15200,7 +15703,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Kickboard_High Cabinet_SwoodDesign_1_Sheet_1_Panel_8.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Kickboard_High Cabinet_SwoodDesign_1_Sheet_1_Panel_8.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15211,7 +15714,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Kickboard_High Cabinet_SwoodDesign_1_Sheet_1_Panel_8.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Kickboard_High Cabinet_SwoodDesign_1_Sheet_1_Panel_8.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15222,7 +15725,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 2_2_Default.1",
-      "part": "c8d3fd46-1b42-4170-a53e-96693d2e3c97",
+      "part": "d237285f-73cc-47b3-a37d-5d05037a23c4",
       "program": "SwoodNesting_Sheet 2_2_Default",
       "variables": [
         {
@@ -15302,7 +15805,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Bottom_High Cabinet_SwoodDesign_1_Sheet_2_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Bottom_High Cabinet_SwoodDesign_1_Sheet_2_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15313,7 +15816,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Bottom_High Cabinet_SwoodDesign_1_Sheet_2_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Bottom_High Cabinet_SwoodDesign_1_Sheet_2_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15324,7 +15827,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 2_2_Default.2",
-      "part": "70517489-81c2-4a4f-a058-67fbb8b1e8c0",
+      "part": "953e54b7-4b1b-4e4c-9870-649375933635",
       "program": "SwoodNesting_Sheet 2_2_Default",
       "variables": [
         {
@@ -15353,7 +15856,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.50000000000006"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
@@ -15404,7 +15907,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Sheet_2_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Sheet_2_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15415,7 +15918,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Sheet_2_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Sheet_2_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15426,7 +15929,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 2_2_Default.3",
-      "part": "da4d36dc-a7c9-46ef-9296-5f8c07dc5248",
+      "part": "71fc68d4-2cc6-4ce1-a178-ca4bcd35da40",
       "program": "SwoodNesting_Sheet 2_2_Default",
       "variables": [
         {
@@ -15451,15 +15954,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELY",
-          "value": "1.99999999999975"
+          "value": "2"
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.49999999999995"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -15506,7 +16009,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_3.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_3.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15517,7 +16020,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_3.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_3.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15528,7 +16031,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 2_2_Default.4",
-      "part": "0db47bfc-679a-4af9-a044-9943de9cfec7",
+      "part": "5d2b0064-4ca6-4e9c-9027-4a783050e677",
       "program": "SwoodNesting_Sheet 2_2_Default",
       "variables": [
         {
@@ -15557,11 +16060,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELZ",
-          "value": "9.50000000000006"
+          "value": "9.5"
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -15608,7 +16111,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_4.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_4.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15619,7 +16122,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_4.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Sheet_2_Panel_4.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15630,7 +16133,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 2_2_Default.5",
-      "part": "e26ca975-bd37-440f-828a-9020645b5772",
+      "part": "75dead2b-cf69-46e3-949e-3eecb96935c1",
       "program": "SwoodNesting_Sheet 2_2_Default",
       "variables": [
         {
@@ -15710,7 +16213,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front_Doors_SwoodDesign_1_Sheet_2_Panel_5.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front_Doors_SwoodDesign_1_Sheet_2_Panel_5.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15721,7 +16224,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front_Doors_SwoodDesign_1_Sheet_2_Panel_5.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front_Doors_SwoodDesign_1_Sheet_2_Panel_5.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15732,7 +16235,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 3_3_Default.1",
-      "part": "8970cf60-fed2-47f9-83a2-13685a5b7107",
+      "part": "41ab1579-1b16-48ae-8e1b-05ca61b58f82",
       "program": "SwoodNesting_Sheet 3_3_Default",
       "variables": [
         {
@@ -15753,7 +16256,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELX",
-          "value": "50.0000000000002"
+          "value": "50"
         },
         {
           "alias": "PROGPART_LABELY",
@@ -15765,7 +16268,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -15812,7 +16315,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Front Support_Doors_SwoodDesign_1_Sheet_3_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Front Support_Doors_SwoodDesign_1_Sheet_3_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15823,7 +16326,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Front Support_Doors_SwoodDesign_1_Sheet_3_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Front Support_Doors_SwoodDesign_1_Sheet_3_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15834,7 +16337,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 3_3_Default.2",
-      "part": "7742325a-a432-4dc7-818f-115253e35f85",
+      "part": "4441de20-c3a1-43d2-b2e6-2d0554b46bcd",
       "program": "SwoodNesting_Sheet 3_3_Default",
       "variables": [
         {
@@ -15867,7 +16370,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -15914,7 +16417,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Back Support_Doors_SwoodDesign_1_Sheet_3_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Back Support_Doors_SwoodDesign_1_Sheet_3_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15925,7 +16428,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Back Support_Doors_SwoodDesign_1_Sheet_3_Panel_2.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Back Support_Doors_SwoodDesign_1_Sheet_3_Panel_2.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15936,7 +16439,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 4_4_Default.1",
-      "part": "2cd1eba1-dc76-4eaf-921b-5b053d120e2d",
+      "part": "4008a4b0-280b-4cc0-9c51-1a3018b9f648",
       "program": "SwoodNesting_Sheet 4_4_Default",
       "variables": [
         {
@@ -15957,7 +16460,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELX",
-          "value": "1.70002900645727E-13"
+          "value": "0"
         },
         {
           "alias": "PROGPART_LABELY",
@@ -15969,7 +16472,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_NANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROGPART_NESTING_ILABEL",
@@ -16016,7 +16519,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_BACK_Back_High Cabinet_SwoodDesign_1_1_Sheet_4_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_BACK_Back_High Cabinet_SwoodDesign_1_1_Sheet_4_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16027,7 +16530,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_BACK_Back_High Cabinet_SwoodDesign_1_1_Sheet_4_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_BACK_Back_High Cabinet_SwoodDesign_1_1_Sheet_4_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16038,7 +16541,7 @@ const reportDataRaw ={
     },
     {
       "ID": "SwoodNesting_Sheet 5_5_Default.1",
-      "part": "69c1b82e-e865-4316-b0f1-37ad0d80f6d7",
+      "part": "93e8c3cd-a82c-4baa-9dc2-0c756c828a4d",
       "program": "SwoodNesting_Sheet 5_5_Default",
       "variables": [
         {
@@ -16059,11 +16562,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPART_LABELX",
-          "value": "465.499999999999"
+          "value": "465.5"
         },
         {
           "alias": "PROGPART_LABELY",
-          "value": "578.999999999998"
+          "value": "579"
         },
         {
           "alias": "PROGPART_LABELZ",
@@ -16118,7 +16621,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-SwoodNesting_Back_Doors_SwoodDesign_1_Sheet_5_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-SwoodNesting_Default_Back_Doors_SwoodDesign_1_Sheet_5_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16129,7 +16632,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM_PART_HIGHLIGHT",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Back_Doors_SwoodDesign_1_Sheet_5_Panel_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/program-parts/program-part-highlight-SwoodNesting_Default_Back_Doors_SwoodDesign_1_Sheet_5_Panel_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16146,6 +16649,14 @@ const reportDataRaw ={
         {
           "alias": "MYBOARDPROP",
           "value": "foo"
+        },
+        {
+          "alias": "NBOARD_BOT_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
+          "alias": "NBOARD_CAN_FLIP_TOP_BOT",
+          "value": "False"
         },
         {
           "alias": "NBOARD_COST",
@@ -16192,14 +16703,24 @@ const reportDataRaw ={
           "value": "19"
         },
         {
+          "alias": "NBOARD_TOP_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
           "alias": "NBOARD_TYPE",
           "value": "0"
         },
         {
           "alias": "NBOARD_W",
           "value": "1500"
+        },
+        {
+          "alias": "TESTING",
+          "value": "BAR"
         }
-      ]
+      ],
+      "bottomMaterialVariables": null,
+      "topMaterialVariables": null
     },
     {
       "ID": "MDF 5mm",
@@ -16207,6 +16728,14 @@ const reportDataRaw ={
         {
           "alias": "MYBOARDPROP",
           "value": "foo"
+        },
+        {
+          "alias": "NBOARD_BOT_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
+          "alias": "NBOARD_CAN_FLIP_TOP_BOT",
+          "value": "False"
         },
         {
           "alias": "NBOARD_COST",
@@ -16253,14 +16782,24 @@ const reportDataRaw ={
           "value": "5"
         },
         {
+          "alias": "NBOARD_TOP_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
           "alias": "NBOARD_TYPE",
           "value": "0"
         },
         {
           "alias": "NBOARD_W",
           "value": "1500"
+        },
+        {
+          "alias": "TESTING",
+          "value": "BAR"
         }
-      ]
+      ],
+      "bottomMaterialVariables": null,
+      "topMaterialVariables": null
     },
     {
       "ID": "MDF 18mm",
@@ -16268,6 +16807,14 @@ const reportDataRaw ={
         {
           "alias": "MYBOARDPROP",
           "value": "foo"
+        },
+        {
+          "alias": "NBOARD_BOT_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
+          "alias": "NBOARD_CAN_FLIP_TOP_BOT",
+          "value": "False"
         },
         {
           "alias": "NBOARD_COST",
@@ -16314,14 +16861,24 @@ const reportDataRaw ={
           "value": "18"
         },
         {
+          "alias": "NBOARD_TOP_GRAIN_ANGLE",
+          "value": "0"
+        },
+        {
           "alias": "NBOARD_TYPE",
           "value": "0"
         },
         {
           "alias": "NBOARD_W",
           "value": "1220"
+        },
+        {
+          "alias": "TESTING",
+          "value": "BAR"
         }
-      ]
+      ],
+      "bottomMaterialVariables": null,
+      "topMaterialVariables": null
     }
   ],
   "typedObjects": [],
@@ -16331,8 +16888,31 @@ const reportDataRaw ={
       "type": "IMG_REPORT",
       "docType": "IMAGE",
       "processingStatus": 2,
-      "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/images/report-SwoodNesting.jpg",
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/images/report-SwoodNesting_Default.jpg",
       "hidden": true,
+      "storageType": 0,
+      "exists": true,
+      "objType": "REPORT"
+    },
+    {
+      "documentName": "OFFCUT_CONDITION_DOC",
+      "type": "OFFCUT_CONDITION_DOC",
+      "docType": "TEMPLATE",
+      "processingStatus": 2,
+      "absoluteURI": "",
+      "hidden": true,
+      "storageType": 1,
+      "exists": false,
+      "objType": "REPORT",
+      "textContent": "OffcutOffcutOffcutOffcutOffcutOffcutOffcutOffcutOffcutOffcut"
+    },
+    {
+      "documentName": "OFFCUT_EXPORT",
+      "type": "OFFCUT_EXPORT",
+      "docType": "TEMPLATE",
+      "processingStatus": 2,
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/XMLs/SwoodNesting_programOffcutsExport.xml",
+      "hidden": false,
       "storageType": 0,
       "exists": true,
       "objType": "REPORT"
@@ -16342,7 +16922,7 @@ const reportDataRaw ={
       "type": "Report",
       "docType": "TEMPLATE",
       "processingStatus": 2,
-      "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodNesting/index.html",
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodNesting/index.html",
       "hidden": false,
       "storageType": 0,
       "exists": true,
@@ -16465,7 +17045,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "129.038189704947"
+          "value": "129.038"
         },
         {
           "alias": "TOOL_USED",
@@ -16584,11 +17164,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0506666666666667"
+          "value": "0.051"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "82.2230561542821"
+          "value": "82.223"
         },
         {
           "alias": "TOOL_USED",
@@ -16711,7 +17291,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "94.6430561542821"
+          "value": "94.643"
         },
         {
           "alias": "TOOL_USED",
@@ -16830,11 +17410,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0900000000000004"
+          "value": "0.09"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "83.5730561542821"
+          "value": "83.573"
         },
         {
           "alias": "TOOL_USED",
@@ -17103,11 +17683,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "2.28317446507121"
+          "value": "2.283"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "178.60543189548"
+          "value": "178.605"
         },
         {
           "alias": "TOOL_USED",
@@ -17226,11 +17806,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "3.36090786212843"
+          "value": "3.361"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "178.605431895481"
+          "value": "178.605"
         },
         {
           "alias": "TOOL_USED",
@@ -17353,7 +17933,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "93.8030561542821"
+          "value": "93.803"
         },
         {
           "alias": "TOOL_USED",
@@ -17472,11 +18052,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "8.07574887641639"
+          "value": "8.076"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "10.5000000000001"
+          "value": "10.5"
         },
         {
           "alias": "TOOL_USED",
@@ -17622,11 +18202,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "20.7301128108786"
+          "value": "20.73"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "456.023215613792"
+          "value": "456.023"
         },
         {
           "alias": "TOOL_USED",
@@ -17745,11 +18325,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "7.96654265925521"
+          "value": "7.967"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "240.539461261002"
+          "value": "240.539"
         },
         {
           "alias": "TOOL_USED",
@@ -17868,11 +18448,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.27427969204377"
+          "value": "0.274"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "81.2435017411143"
+          "value": "81.244"
         },
         {
           "alias": "TOOL_USED",
@@ -17995,7 +18575,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "97.9968844212223"
+          "value": "97.997"
         },
         {
           "alias": "TOOL_USED",
@@ -18114,11 +18694,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0870000000000004"
+          "value": "0.087"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "65.0268844212213"
+          "value": "65.027"
         },
         {
           "alias": "TOOL_USED",
@@ -18485,7 +19065,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -18616,7 +19196,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -18659,7 +19239,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -18671,7 +19251,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -20493,7 +21073,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -20505,7 +21085,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -20581,7 +21161,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -20712,7 +21292,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -20755,7 +21335,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -20767,7 +21347,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -20886,7 +21466,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -21148,7 +21728,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -21160,7 +21740,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -21279,7 +21859,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -21760,7 +22340,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -21891,7 +22471,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -21934,7 +22514,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -21946,7 +22526,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -23768,7 +24348,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -23780,7 +24360,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -23987,7 +24567,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -24030,7 +24610,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -24042,7 +24622,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -24161,7 +24741,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -24423,7 +25003,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -24435,7 +25015,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -24554,7 +25134,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -24690,34 +25270,34 @@ const reportDataRaw ={
         "quantity": 0.0022002,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.15401399999999998
+        "cost": 0.15
       },
       {
         "type": "STOCK",
         "name": "MDF 5mm",
         "count": 1,
-        "quantity": 0.01041930000000001,
+        "quantity": 0.0104193,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.7293510000000006
+        "cost": 0.73
       },
       {
         "type": "STOCK",
         "name": "MDF 5mm",
         "count": 1,
-        "quantity": 0.005390489999999779,
+        "quantity": 0.00539049,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.3773342999999845
+        "cost": 0.38
       },
       {
         "type": "PROGRAM",
         "name": "Back_Doors_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 2.153536495082452,
+        "quantity": 2.15354,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 2.153536495082452
+        "cost": 2.15
       },
       {
         "type": "STOCK",
@@ -24726,52 +25306,52 @@ const reportDataRaw ={
         "quantity": 0.012365124,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.7095371999999998
+        "cost": 3.71
       },
       {
         "type": "EDGEBAND",
         "name": "Edge Band1 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.9079999999999999,
+        "quantity": 0.908,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.7239999999999998
+        "cost": 2.72
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010351200000000074,
+        "quantity": 0.0103512,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.1053600000000223
+        "cost": 3.11
       },
       {
         "type": "PROGRAM",
         "name": "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 1.5788842692380356,
+        "quantity": 1.57888,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.5788842692380356
+        "cost": 1.58
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.002200200000000003,
+        "quantity": 0.0022002,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.1540140000000002
+        "cost": 0.15
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0011001000000000019,
+        "quantity": 0.0011001,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.33003000000000055
+        "cost": 0.33
       },
       {
         "type": "EDGEBAND",
@@ -24780,25 +25360,25 @@ const reportDataRaw ={
         "quantity": 0.946,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 8.514
+        "cost": 8.51
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband2 [ Mahogany B | MA1 ]",
         "count": 3,
-        "quantity": 0.37949999999999995,
+        "quantity": 0.3795,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4154999999999998
+        "cost": 3.42
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband3 [ Mahogany B | MA1 ]",
         "count": 3,
-        "quantity": 0.37949999999999995,
+        "quantity": 0.3795,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4154999999999998
+        "cost": 3.42
       },
       {
         "type": "EDGEBAND",
@@ -24807,25 +25387,25 @@ const reportDataRaw ={
         "quantity": 0.944,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 8.495999999999999
+        "cost": 8.5
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 3,
-        "quantity": 0.006839106999999967,
+        "quantity": 0.006839107,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 6.15519629999997
+        "cost": 6.16
       },
       {
         "type": "PROGRAM",
         "name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 1.3943842692380355,
+        "quantity": 1.39438,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 4.183152807714107
+        "cost": 4.18
       },
       {
         "type": "EDGEBAND",
@@ -24834,106 +25414,7 @@ const reportDataRaw ={
         "quantity": 0.593,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.779
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband2 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.5929999999999999,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.7789999999999995
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband3 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.817,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 2.4509999999999996
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband4 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.817,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 2.4509999999999996
-      },
-      {
-        "type": "STOCK",
-        "name": "Beech 19mm",
-        "count": 1,
-        "quantity": 0.009227673000001086,
-        "quantityUnit": "m3",
-        "unitCost": 300,
-        "cost": 2.768301900000326
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband1 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.47200000000000003,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.4160000000000001
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband2 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 1.1505,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 3.4515000000000002
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband3 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.47099999999999986,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.4129999999999996
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband4 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 1.1495000000000002,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 3.4485000000000006
-      },
-      {
-        "type": "STOCK",
-        "name": "Beech 19mm",
-        "count": 1,
-        "quantity": 0.010326652000004398,
-        "quantityUnit": "m3",
-        "unitCost": 300,
-        "cost": 3.0979956000013193
-      },
-      {
-        "type": "PROGRAM",
-        "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
-        "count": 1,
-        "quantity": 3.014810106009186,
-        "quantityUnit": "Min",
-        "unitCost": 1,
-        "cost": 3.014810106009186
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband1 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.5929999999999999,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.7789999999999995
+        "cost": 1.78
       },
       {
         "type": "EDGEBAND",
@@ -24942,7 +25423,7 @@ const reportDataRaw ={
         "quantity": 0.593,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.779
+        "cost": 1.78
       },
       {
         "type": "EDGEBAND",
@@ -24951,7 +25432,7 @@ const reportDataRaw ={
         "quantity": 0.817,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.4509999999999996
+        "cost": 2.45
       },
       {
         "type": "EDGEBAND",
@@ -24960,25 +25441,25 @@ const reportDataRaw ={
         "quantity": 0.817,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.4509999999999996
+        "cost": 2.45
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.009227673000000061,
+        "quantity": 0.009227673,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 2.768301900000018
+        "cost": 2.77
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband1 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.4719999999999999,
+        "quantity": 0.472,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.4159999999999997
+        "cost": 1.42
       },
       {
         "type": "EDGEBAND",
@@ -24987,16 +25468,16 @@ const reportDataRaw ={
         "quantity": 1.1505,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4515000000000002
+        "cost": 3.45
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband3 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.4710000000000001,
+        "quantity": 0.471,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.4130000000000003
+        "cost": 1.41
       },
       {
         "type": "EDGEBAND",
@@ -25005,40 +25486,139 @@ const reportDataRaw ={
         "quantity": 1.1495,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4485
+        "cost": 3.45
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010326652000004986,
+        "quantity": 0.010326652,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.0979956000014957
+        "cost": 3.1
+      },
+      {
+        "type": "PROGRAM",
+        "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
+        "count": 1,
+        "quantity": 3.01481,
+        "quantityUnit": "Min",
+        "unitCost": 1,
+        "cost": 3.01
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband1 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.593,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.78
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband2 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.593,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.78
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband3 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.817,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 2.45
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband4 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.817,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 2.45
+      },
+      {
+        "type": "STOCK",
+        "name": "Beech 19mm",
+        "count": 1,
+        "quantity": 0.009227673,
+        "quantityUnit": "m3",
+        "unitCost": 300,
+        "cost": 2.77
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband1 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.472,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.42
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband2 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 1.1505,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 3.45
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband3 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.471,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.41
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband4 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 1.1495,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 3.45
+      },
+      {
+        "type": "STOCK",
+        "name": "Beech 19mm",
+        "count": 1,
+        "quantity": 0.010326652,
+        "quantityUnit": "m3",
+        "unitCost": 300,
+        "cost": 3.1
       },
       {
         "type": "PROGRAM",
         "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 1,
-        "quantity": 3.032772329293486,
+        "quantity": 3.03277,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 3.032772329293486
+        "cost": 3.03
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0022800000000000016,
+        "quantity": 0.00228,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.6840000000000005
+        "cost": 0.68
       },
       {
         "type": "PROGRAM",
         "name": "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling",
         "count": 1,
-        "quantity": 1.37122871368248,
+        "quantity": 1.37123,
         "quantityUnit": "Min",
         "unitCost": 0,
         "cost": 0
@@ -25047,76 +25627,76 @@ const reportDataRaw ={
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0018050000000000037,
+        "quantity": 0.001805,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.5415000000000011
+        "cost": 0.54
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010092420000000143,
+        "quantity": 0.01009242,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.027726000000043
+        "cost": 3.03
       },
       {
         "type": "PROGRAM",
         "name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 1,
-        "quantity": 1.5648842692380358,
+        "quantity": 1.56488,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.5648842692380358
+        "cost": 1.56
       },
       {
         "type": "PROGRAM",
         "name": "SwoodNesting_Sheet 1_1_Default",
         "count": 1,
-        "quantity": 8.25548462168479,
+        "quantity": 8.25548,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 8.25548462168479
+        "cost": 8.26
       },
       {
         "type": "PROGRAM",
         "name": "SwoodNesting_Sheet 2_2_Default",
         "count": 1,
-        "quantity": 4.325439074780413,
+        "quantity": 4.32544,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 4.325439074780413
+        "cost": 4.33
       },
       {
         "type": "PROGRAM",
         "name": "SwoodNesting_Sheet 3_3_Default",
         "count": 1,
-        "quantity": 1.3586296905526338,
+        "quantity": 1.35863,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.3586296905526338
+        "cost": 1.36
       },
       {
         "type": "PROGRAM",
         "name": "SwoodNesting_Sheet 4_4_Default",
         "count": 1,
-        "quantity": 1.6347314070203725,
+        "quantity": 1.63473,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.6347314070203725
+        "cost": 1.63
       },
       {
         "type": "PROGRAM",
         "name": "SwoodNesting_Sheet 5_5_Default",
         "count": 1,
-        "quantity": 1.0852314070203548,
+        "quantity": 1.08523,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.0852314070203548
+        "cost": 1.09
       }
     ],
-    "cost": 125.83121427763697
+    "cost": 125.83
   },
   "swcps": [
     {
@@ -25126,7 +25706,7 @@ const reportDataRaw ={
     }
   ],
   "license": {
-    "certificate": "eyJsaWNlbnNlSW5mbyI6eyJzdGF0dXMiOnRydWUsInRpZXIiOjAsInR5cGUiOiJTdGFuZGFyZCIsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnlJRCI6IjEwNTEiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwic3RhdHVzU3VicyI6dHJ1ZSwibWVzc2FnZSI6IkxpY2Vuc2UgVmFsaWQifSwicHJvamVjdE5hbWUiOiJTd29vZE5lc3RpbmciLCJwcm9qZWN0UGF0aCI6IkM6XFxTd29vZCBEYXRhIERpcmVjdG9yeVxcU1dPT0REZXNpZ25cXEZyYW1lc1xcUmVwb3J0IEV4YW1wbGVcXFN3b29kTmVzdGluZy5TTERBU00iLCJjcmVhdGVkRGF0ZSI6IjIwMjUtMTItMDlUMTQ6Mjk6MTMuOTcwNzUxNCswMDowMCIsInRpZXIiOjAsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnkiOiJTb2xpZCBTb2x1dGlvbnMiLCJwYW5lbHNMZW5ndGgiOjE1LCJwcm9ncmFtc0xlbmd0aCI6MTIsImFzc2VtYmxpZXNMZW5ndGgiOjEsInBhcnRzTGVuZ3RoIjoyNX0=.RAAlcBZxZAr9bq9T94jyhCRZytecaY12wQKKVyFc5VFmwwBwkxIzIYw1iPN5E4zY5+ZEsfs0WmbCOaimiuCwXQPR6hHy3USXKjIALSYBrjLOcOjc4u2nHMvIM3e+NZKV",
+    "certificate": "eyJsaWNlbnNlSW5mbyI6eyJzdGF0dXMiOnRydWUsInRpZXIiOjAsInR5cGUiOiJTdGFuZGFyZCIsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnlJRCI6IjEwNTEiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwic3RhdHVzU3VicyI6dHJ1ZSwibWVzc2FnZSI6IkxpY2Vuc2UgVmFsaWQifSwicHJvamVjdE5hbWUiOiJTd29vZE5lc3RpbmciLCJwcm9qZWN0UGF0aCI6IkM6XFxTd29vZCBEYXRhIERpcmVjdG9yeVxcU1dPT0REZXNpZ25cXEZyYW1lc1xcUmVwb3J0IEV4YW1wbGVcXFN3b29kTmVzdGluZy5zbGRhc20iLCJjcmVhdGVkRGF0ZSI6IjIwMjYtMDUtMThUMjI6NTc6MTAuMzE2NTk5MSswMTowMCIsInRpZXIiOjAsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnkiOiJTb2xpZCBTb2x1dGlvbnMiLCJwYW5lbHNMZW5ndGgiOjE1LCJwcm9ncmFtc0xlbmd0aCI6MTIsImFzc2VtYmxpZXNMZW5ndGgiOjEsInBhcnRzTGVuZ3RoIjoyNX0=.oFyYx1U/fys0vISN3tnD9UGzlrDQo08ircnDC+Ejhvc+cSbyQQgM87sbTaSXXriifuu3Sv/oUxCJm8SkJzlaxb62LrYqy89oDRLg+XGUcd46qGuQ8C1v4AaXVoFObPXt",
     "status": true,
     "tier": 0,
     "company": "Solid Solutions",
